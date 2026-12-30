@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 540" role="img">
+<title>Time to sustained separation by lower-angle error</title>
+<desc>Fraction still without a confirmed event at 10 cm, with mean scores.</desc>
+<rect width="1080" height="540" fill="#f7f9fc" rx="16"/>
+<g font-family="Arial, Helvetica, sans-serif" fill="#162338">
+<text x="40" y="49" fill="#162338" font-size="31" font-weight="700" text-anchor="start">How long do the two tips stay close?</text>
+<text x="40" y="83" fill="#415571" font-size="19" font-weight="400" text-anchor="start">Pairs without a confirmed separation  /  10 cm for 3 consecutive frames  /  60 fps</text>
+<path d="M90,128.0h735" stroke="#c9d3e0"/>
+<text x="78" y="134.0" fill="#415571" font-size="17" font-weight="400" text-anchor="end">100%</text>
+<path d="M90,208.0h735" stroke="#c9d3e0"/>
+<text x="78" y="214.0" fill="#415571" font-size="17" font-weight="400" text-anchor="end">75%</text>
+<path d="M90,288.0h735" stroke="#c9d3e0"/>
+<text x="78" y="294.0" fill="#415571" font-size="17" font-weight="400" text-anchor="end">50%</text>
+<path d="M90,368.0h735" stroke="#c9d3e0"/>
+<text x="78" y="374.0" fill="#415571" font-size="17" font-weight="400" text-anchor="end">25%</text>
+<path d="M90,448.0h735" stroke="#c9d3e0"/>
+<text x="78" y="454.0" fill="#415571" font-size="17" font-weight="400" text-anchor="end">0%</text>
+<text x="90.0" y="477" fill="#415571" font-size="17" font-weight="400" text-anchor="middle">0</text>
+<text x="181.875" y="477" fill="#415571" font-size="17" font-weight="400" text-anchor="middle">1</text>
+<text x="273.75" y="477" fill="#415571" font-size="17" font-weight="400" text-anchor="middle">2</text>
+<text x="365.625" y="477" fill="#415571" font-size="17" font-weight="400" text-anchor="middle">3</text>
+<text x="457.5" y="477" fill="#415571" font-size="17" font-weight="400" text-anchor="middle">4</text>
+<text x="549.375" y="477" fill="#415571" font-size="17" font-weight="400" text-anchor="middle">5</text>
+<text x="641.25" y="477" fill="#415571" font-size="17" font-weight="400" text-anchor="middle">6</text>
+<text x="733.125" y="477" fill="#415571" font-size="17" font-weight="400" text-anchor="middle">7</text>
+<text x="825.0" y="477" fill="#415571" font-size="17" font-weight="400" text-anchor="middle">8</text>
+<text x="457.5" y="515" fill="#415571" font-size="18" font-weight="400" text-anchor="middle">Seconds since release</text>
+<text x="865" y="127" fill="#415571" font-size="14" font-weight="700" text-anchor="start">LOWER ANGLE</text>
+<path d="M90 128 H307.438 V134.667 H308.969 V141.333 H319.688 V168.000 H336.531 V181.333 H354.906 V188.000 H356.438 V194.667 H357.969 V208.000 H380.938 V214.667 H384.000 V221.333 H428.406 V228.000 H429.938 V234.667 H459.031 V248.000 H468.219 V254.667 H469.750 V261.333 H472.812 V268.000 H474.344 V274.667 H477.406 V281.333 H480.469 V288.000 H500.375 V301.333 H511.094 V308.000 H512.625 V314.667 H537.125 V321.333 H538.656 V328.000 H544.781 V334.667 H546.312 V341.333 H569.281 V348.000 H572.344 V361.333 H578.469 V368.000 H610.625 V374.667 H615.219 V381.333 H742.312 V388.000 H745.375 V394.667 H825" fill="none" stroke="#00645d" stroke-width="3"/>
+<path d="M865 159h36" stroke="#00645d" stroke-width="4"/>
+<text x="915" y="166" fill="#00645d" font-size="22" font-weight="700" text-anchor="start">±0.1°</text>
+<text x="865" y="197" fill="#162338" font-size="20" font-weight="700" text-anchor="start">4.73 s mean</text>
+<text x="865" y="221" fill="#415571" font-size="16" font-weight="400" text-anchor="start">8/48 censored</text>
+<path d="M90 128 H233.938 V141.333 H241.594 V148.000 H249.250 V161.333 H279.875 V181.333 H282.938 V194.667 H286.000 V208.000 H287.531 V221.333 H296.719 V234.667 H313.562 V248.000 H327.344 V261.333 H350.312 V268.000 H351.844 V274.667 H376.344 V281.333 H379.406 V288.000 H382.469 V301.333 H384.000 V308.000 H387.062 V314.667 H399.312 V321.333 H402.375 V328.000 H411.562 V334.667 H413.094 V341.333 H423.812 V354.667 H457.500 V368.000 H497.312 V374.667 H508.031 V381.333 H655.031 V388.000 H674.938 V394.667 H791.312 V401.333 H825" fill="none" stroke="#3658ae" stroke-width="3" stroke-dasharray="10 4"/>
+<path d="M865 265h36" stroke="#3658ae" stroke-width="4" stroke-dasharray="10 4"/>
+<text x="915" y="272" fill="#3658ae" font-size="22" font-weight="700" text-anchor="start">±0.5°</text>
+<text x="865" y="303" fill="#162338" font-size="20" font-weight="700" text-anchor="start">3.76 s mean</text>
+<text x="865" y="327" fill="#415571" font-size="16" font-weight="400" text-anchor="start">7/48 censored</text>
+<path d="M90 128 H220.156 V148.000 H221.688 V161.333 H223.219 V168.000 H227.812 V174.667 H229.344 V181.333 H255.375 V188.000 H256.906 V194.667 H264.562 V208.000 H267.625 V221.333 H269.156 V228.000 H270.688 V234.667 H272.219 V241.333 H273.750 V248.000 H279.875 V254.667 H281.406 V261.333 H284.469 V274.667 H301.312 V281.333 H302.844 V288.000 H333.469 V294.667 H335.000 V301.333 H339.594 V314.667 H341.125 V328.000 H345.719 V334.667 H350.312 V341.333 H359.500 V348.000 H371.750 V354.667 H385.531 V361.333 H387.062 V374.667 H388.594 V381.333 H402.375 V388.000 H403.906 V394.667 H457.500 V401.333 H463.625 V408.000 H667.281 V414.667 H713.219 V421.333 H751.500 V428.000 H776.000 V434.667 H825" fill="none" stroke="#ad451d" stroke-width="3" stroke-dasharray="3 3"/>
+<path d="M865 371h36" stroke="#ad451d" stroke-width="4" stroke-dasharray="3 3"/>
+<text x="915" y="378" fill="#ad451d" font-size="22" font-weight="700" text-anchor="start">±1.0°</text>
+<text x="865" y="409" fill="#162338" font-size="20" font-weight="700" text-anchor="start">2.98 s mean</text>
+<text x="865" y="433" fill="#415571" font-size="16" font-weight="400" text-anchor="start">2/48 censored</text>
+<text x="865" y="500" fill="#415571" font-size="16" font-weight="400" text-anchor="start">Means capped at 8 s</text>
+</g>
+</svg>

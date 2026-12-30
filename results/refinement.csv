@@ -1,0 +1,4 @@
+threshold_cm,pairs,changed_frame,changed_censoring,max_abs_capped_delta_frames
+5,144,0,0,0
+10,144,0,0,0
+20,144,0,0,0
