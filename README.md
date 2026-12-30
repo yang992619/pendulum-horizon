@@ -1,10 +1,20 @@
 # Pendulum Horizon
 
-**When does a faster simulation change a scientific decision?** This small, deterministic double-pendulum benchmark checks whether a solver preserves the frame at which two trajectories separate.
+**How long does a double-pendulum forecast remain useful?** Two studies examine different parts of that question. The first compares training targets on recorded motion. The second tests how solver resolution changes event timing in an ideal system.
 
 [中文说明](README.zh-CN.md) · [Reproduction protocol](METHODS.md) · [Trial data](results/trials.csv) · [Solver disagreements](results/failures.csv)
 
-## A 0.21 mm difference moves an event by 44 frames
+## Recorded motion · What does torque supervision buy?
+
+In a retrospective comparison across **39 phone recordings and 490 forecast starts**, using a calibrated torque balance to supply the acceleration target extended the trained network's mean time to 10° joint error from 0.695 to 1.175 s. The paired gain was **0.479 s**. Direct integration averaged 1.290 s. The network's interval against direct integration includes zero.
+
+![Paired horizon contrasts and conditional intervals for eight analyses](torque/contrasts.svg)
+
+[Eight anonymized comparisons, limits and scoring](torque/README.md) · [Aggregate CSV](torque/aggregates.csv) · [Check the arithmetic](torque/audit.py)
+
+## Simulation · A 0.21 mm difference moves an event by 44 frames
+
+This separate benchmark uses tip separation in centimetres. Its scores are not interchangeable with the angular errors in the recordings.
 
 Release both pendulums at rest. Set the upper angle to 120° and the lower angle to −120°. Give the second pendulum an extra −0.1° on the lower link. Record a separation when the tips are at least 20 cm apart for three consecutive frames at 60 fps.
 
@@ -24,6 +34,7 @@ Python 3.9+ with the standard library. No credentials, network access or GPU req
 git clone https://github.com/yang992619/pendulum-horizon.git
 cd pendulum-horizon
 python3 case.py
+python3 torque/audit.py
 python3 -m unittest discover -v
 python3 verify.py
 ```
@@ -59,4 +70,4 @@ All comparisons use 480 Hz as the reference and sample observations at 60 fps. C
 
 ## Scope
 
-This independent research project follows a question raised by [ChaoticNet](https://github.com/yang992619/ChaoticNet). How much of a short prediction window can initial-angle uncertainty alone explain? The idealized point-mass model here isolates that effect. It has different geometry and scoring rules from the physical apparatus. All code and results here are self-contained, with no imported footage, private observations or learned weights.
+This independent research project follows a question raised by [ChaoticNet](https://github.com/yang992619/ChaoticNet). How much of a short prediction window can initial-angle uncertainty alone explain? The idealized point-mass model here isolates that effect. It has different geometry and scoring rules from the physical apparatus. The simulation is fully reproducible from source. The recorded study shares aggregate checks only. Full replay requires the private scoring tables.

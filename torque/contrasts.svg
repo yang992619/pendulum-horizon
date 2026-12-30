@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 590" role="img">
+<title>Torque target minus each alternative, in seconds</title>
+<desc>All eight conditional intervals are positive against FIR. All eight contain zero against direct integration.</desc>
+<rect width="1100" height="590" rx="16" fill="#f7f9fc"/>
+<g font-family="Arial,Helvetica,sans-serif">
+<text x="32" y="46" fill="#162338" font-size="29" font-weight="700" text-anchor="start">Same torque target, two different comparisons</text>
+<text x="32" y="81" fill="#00645d" font-size="18" font-weight="700" text-anchor="start">●   Torque − video differentiation</text>
+<text x="380" y="81" fill="#ae481b" font-size="18" font-weight="700" text-anchor="start">◆   Torque − direct integration</text>
+<text x="1060" y="81" fill="#243852" font-size="16" font-weight="400" text-anchor="end">Conditional 95% intervals</text>
+<rect x="22" y="130" width="1056" height="51" fill="#eaf0f5"/>
+<rect x="22" y="232" width="1056" height="51" fill="#eaf0f5"/>
+<rect x="22" y="334" width="1056" height="51" fill="#eaf0f5"/>
+<rect x="22" y="436" width="1056" height="51" fill="#eaf0f5"/>
+<path d="M272.0 126V538" stroke="#cbd4df" stroke-width="1.6"/>
+<text x="272.0" y="117" fill="#243852" font-size="16" font-weight="400" text-anchor="middle">-0.2</text>
+<path d="M396.0 126V538" stroke="#485c74" stroke-width="1.6"/>
+<text x="396.0" y="117" fill="#243852" font-size="16" font-weight="400" text-anchor="middle">0</text>
+<path d="M520.0 126V538" stroke="#cbd4df" stroke-width="1.6"/>
+<text x="520.0" y="117" fill="#243852" font-size="16" font-weight="400" text-anchor="middle">+0.2</text>
+<path d="M644.0 126V538" stroke="#cbd4df" stroke-width="1.6"/>
+<text x="644.0" y="117" fill="#243852" font-size="16" font-weight="400" text-anchor="middle">+0.4</text>
+<path d="M768.0 126V538" stroke="#cbd4df" stroke-width="1.6"/>
+<text x="768.0" y="117" fill="#243852" font-size="16" font-weight="400" text-anchor="middle">+0.6</text>
+<path d="M892.0 126V538" stroke="#cbd4df" stroke-width="1.6"/>
+<text x="892.0" y="117" fill="#243852" font-size="16" font-weight="400" text-anchor="middle">+0.8</text>
+<path d="M1016.0 126V538" stroke="#cbd4df" stroke-width="1.6"/>
+<text x="1016.0" y="117" fill="#243852" font-size="16" font-weight="400" text-anchor="middle">+1.0</text>
+<text x="32" y="162" fill="#243852" font-size="18" font-weight="400" text-anchor="start">Initial fit</text>
+<path d="M712.088 149H929.16 M712.088 144v10 M929.16 144v10" stroke="#00645d" stroke-width="2.4"/>
+<circle cx="786.08" cy="149" r="5.5" fill="#00645d"/>
+<path d="M330.958 163H491.833 M330.958 158v10 M491.833 158v10" stroke="#ae481b" stroke-width="2.4"/>
+<path d="M353.355 156.5l6.5 6.5 -6.5 6.5 -6.5 -6.5Z" fill="#ae481b"/>
+<text x="32" y="213" fill="#243852" font-size="18" font-weight="700" text-anchor="start">Matched training</text>
+<path d="M632.802 200H804.126 M632.802 195v10 M804.126 195v10" stroke="#00645d" stroke-width="2.4"/>
+<circle cx="693.221" cy="200" r="5.5" fill="#00645d"/>
+<path d="M270.673 214H483.294 M270.673 209v10 M483.294 209v10" stroke="#ae481b" stroke-width="2.4"/>
+<path d="M324.543 207.5l6.5 6.5 -6.5 6.5 -6.5 -6.5Z" fill="#ae481b"/>
+<text x="32" y="264" fill="#243852" font-size="18" font-weight="400" text-anchor="start">Prefix, fixed starts</text>
+<path d="M603.905 251H765.103 M603.905 246v10 M765.103 246v10" stroke="#00645d" stroke-width="2.4"/>
+<circle cx="658.615" cy="251" r="5.5" fill="#00645d"/>
+<path d="M290.87 265H447.039 M290.87 260v10 M447.039 260v10" stroke="#ae481b" stroke-width="2.4"/>
+<path d="M328.343 258.5l6.5 6.5 -6.5 6.5 -6.5 -6.5Z" fill="#ae481b"/>
+<text x="32" y="315" fill="#243852" font-size="18" font-weight="400" text-anchor="start">Prefix, new screen</text>
+<path d="M597.263 302H800.446 M597.263 297v10 M800.446 297v10" stroke="#00645d" stroke-width="2.4"/>
+<circle cx="664.787" cy="302" r="5.5" fill="#00645d"/>
+<path d="M291.744 316H450.712 M291.744 311v10 M450.712 311v10" stroke="#ae481b" stroke-width="2.4"/>
+<path d="M336.419 309.5l6.5 6.5 -6.5 6.5 -6.5 -6.5Z" fill="#ae481b"/>
+<text x="32" y="366" fill="#243852" font-size="18" font-weight="400" text-anchor="start">Zero reference</text>
+<path d="M607.567 353H790.337 M607.567 348v10 M790.337 348v10" stroke="#00645d" stroke-width="2.4"/>
+<circle cx="673.875" cy="353" r="5.5" fill="#00645d"/>
+<path d="M244.418 367H472.364 M244.418 362v10 M472.364 362v10" stroke="#ae481b" stroke-width="2.4"/>
+<path d="M302.672 360.5l6.5 6.5 -6.5 6.5 -6.5 -6.5Z" fill="#ae481b"/>
+<text x="32" y="417" fill="#243852" font-size="18" font-weight="400" text-anchor="start">Rescaled, initial</text>
+<path d="M735.637 404H875.528 M735.637 399v10 M875.528 399v10" stroke="#00645d" stroke-width="2.4"/>
+<circle cx="787.557" cy="404" r="5.5" fill="#00645d"/>
+<path d="M344.471 418H459.446 M344.471 413v10 M459.446 413v10" stroke="#ae481b" stroke-width="2.4"/>
+<path d="M369.114 411.5l6.5 6.5 -6.5 6.5 -6.5 -6.5Z" fill="#ae481b"/>
+<text x="32" y="468" fill="#243852" font-size="18" font-weight="400" text-anchor="start">Rescaled, trained</text>
+<path d="M594.644 455H803.854 M594.644 450v10 M803.854 450v10" stroke="#00645d" stroke-width="2.4"/>
+<circle cx="691.562" cy="455" r="5.5" fill="#00645d"/>
+<path d="M295.025 469H484.441 M295.025 464v10 M484.441 464v10" stroke="#ae481b" stroke-width="2.4"/>
+<path d="M327.105 462.5l6.5 6.5 -6.5 6.5 -6.5 -6.5Z" fill="#ae481b"/>
+<text x="32" y="519" fill="#243852" font-size="18" font-weight="400" text-anchor="start">Drawing refit</text>
+<path d="M724.867 506H891.369 M724.867 501v10 M891.369 501v10" stroke="#00645d" stroke-width="2.4"/>
+<circle cx="789.175" cy="506" r="5.5" fill="#00645d"/>
+<path d="M341.751 520H439.673 M341.751 515v10 M439.673 515v10" stroke="#ae481b" stroke-width="2.4"/>
+<path d="M379.653 513.5l6.5 6.5 -6.5 6.5 -6.5 -6.5Z" fill="#ae481b"/>
+<text x="32" y="570" fill="#243852" font-size="17" font-weight="400" text-anchor="start">Paired change in mean time to first angular error above 10° (s). Positive values favor the torque target.</text>
+</g>
+</svg>
